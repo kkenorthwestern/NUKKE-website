@@ -1,0 +1,26 @@
+/* Simple responsive styles for the NU KKE Club site */
+:root{
+  --bg:#f6f7fb;
+  --card:#ffffff;
+  --nw-purple:#4E2A84; /* HEX from user */
+  --purple-90-60:#6A3FB0; /* complementary purple (approx for "Purple 90-60") */
+  --accent:var(--nw-purple);
+  --text:#222;
+  --muted:#555;
+  --font-heading: 'Poppins', 'Akkurat Pro', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+  --font-body: 'Noto Serif', Georgia, 'Times New Roman', serif;
+}
+*{box-sizing:border-box}
+.site-header h1{margin:0;font-size:1.6rem}
+.tagline{margin:6px 0 0;font-size:0.95rem;opacity:0.95}
+.header-row{display:flex;align-items:center;gap:14px}
+.logo{width:72px;height:auto;border-radius:0;background:transparent;padding:0}
+.site-title h1{margin:0}
+
+body{font-family:var(--font-body);margin:0;background:var(--bg);color:var(--text);line-height:1.6;font-size:16px}
+.container{max-width:900px;margin:0 auto;padding:20px}
+.site-header{color:#fff;padding:28px 0;background-image:linear-gradient(90deg,var(--nw-purple),var(--purple-90-60));background-size:cover;background-position:center;background-repeat:no-repeat}
+footer{padding:18px 0;text-align:center;color:var(--muted);font-size:0.9rem}
+h2{margin-top:0;color:var(--accent)}
+a{color:var(--accent);text-decoration:none}
+@media (max-width:600px){.container{padding:14px}.site-header h1{font-size:1.25rem}.header-row{flex-direction:row;gap:10px}.logo{width:60px}}
